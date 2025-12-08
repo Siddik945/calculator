@@ -1,29 +1,31 @@
-body{
-    background-color: gray;
-    text-align: center;
+body {
+  background-color: lightblue;
+  height: 100vh; /* পুরো স্ক্রিন */
+  display: flex;
+  justify-content: center; /* horizontally center */
+  align-items: center;
 }
-.main{
-    background-color: rgb(45, 56, 56);
-    border: 2px solid white;
-    margin: 80px 450px;
-    padding: 20px;
-    width: 220px;
+.main {
+  background-color: rgb(45, 56, 56);
+  border: 2px solid white;
+  /* margin: 80px 450px; */
+  padding: 20px;
 }
-.body{
-    padding: 20px 0;
+.body {
+  padding: 20px 0;
 }
-button{
-    width: 40px;
-    padding: 10px;
-    margin: 5px;
+button {
+  width: 40px;
+  padding: 10px;
+  margin: 5px;
 }
-button:hover{
-    border: 2px solid gray;
+button:hover {
+  border: 2px solid gray;
 }
-#display{
-    padding: 10px;
-    margin: 5px;
-    width: 180px;
-    height: 40px;
-    background-color: lightgray;
+#display {
+  padding: 10px;
+  margin: 5px;
+  width: 180px;
+  height: 40px;
+  background-color: lightgray;
 }
